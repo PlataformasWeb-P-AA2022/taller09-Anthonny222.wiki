@@ -23,6 +23,8 @@
 2. Descargar el archivo correspondiente a la versión que va a utilizar
 3. Descomprimir el archivo en la ruta del proyecto renombrando a **symfony**
 
+**ORM USADO:** Symfony Standard Edition
+
 ### Laravel
 
 1. Instalar [Composer](https://laratutorials.com/install-composer-windows-10-xampp/) en Windows 10
@@ -62,6 +64,8 @@ DB_PASSWORD =
 6. Iniciar el servidor de desarrollo
 * php artisan serve
 
+**ORM USADO:** Eloquent ORM
+
 ### CodeIgniter
 
 1. [Descargar](https://www.codeigniter.com/download) CodeIgniter y descomprimir el archivo
@@ -71,6 +75,8 @@ DB_PASSWORD =
 * entramos en **http://localhost/directorio_codeigniter**
 4. Configurar la base de datos
 * se debe configurar el archivo system/application/config/database.php con los parametros a usar
+
+**ORM USADO:** Eloquent ORM
 
 ### Ruby on rails
 
@@ -90,3 +96,5 @@ DB_PASSWORD =
 12. Ejecutar el el comando **bundle** para actualizar los cambios
 13. Instalar Webpack con el comando **rails webpacker:install**
 14. Ejecutar rails con el comando **rails s**  
+
+**ORM USADO:** ActiveRecord
